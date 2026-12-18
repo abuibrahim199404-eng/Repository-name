@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ev Tadilat ve Dekorasyon | Çeşme</title>
+<meta name="description" content="Çeşme İzmir ev tadilatı, mermer, granit, taş kaplama, seramik, mutfak, banyo ve havuz yenileme hizmetleri.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#263238;line-height:1.7}
+header{background:#172b3a;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-weight:bold;font-size:19px}
+button{padding:9px 15px;border:1px solid white;border-radius:5px;background:transparent;color:white;cursor:pointer;margin:3px}
+.hero{padding:85px 7%;color:white;background:linear-gradient(#142b3bcc,#142b3bcc),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero h1{font-size:40px;max-width:700px;line-height:1.2}
+.hero p{font-size:19px;max-width:650px}
+.btn{display:inline-block;background:#c99d5a;color:#172b3a;padding:12px 20px;margin:8px 8px 0 0;text-decoration:none;border-radius:5px;font-weight:bold}
+section{padding:55px 7%}
+h2{text-align:center;color:#172b3a;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.service{background:#f5f3ef;padding:23px;border-bottom:3px solid #c99d5a;border-radius:5px}
+.service h3{color:#172b3a}
+.about{background:#f6f6f6;text-align:center}
+.about p{max-width:850px;margin:auto}
+.contact{background:#172b3a;color:white;text-align:center}
+.contact h2{color:white}
+.contact a:not(.btn){color:white}
+footer{background:#101e28;color:white;text-align:center;padding:20px}
+@media(max-width:600px){.hero h1{font-size:32px}header{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">EV TADİLAT VE DEKORASYON</div>
+<div>
+<button onclick="changeLang('tr')">Türkçe</button>
+<button onclick="changeLang('en')">English</button>
+</div>
+</header>
+
+<div class="hero">
+<h1 id="headline"></h1>
+<p id="intro"></p>
+<a class="btn" href="tel:+905384406201" id="call"></a>
+<a class="btn" href="https://wa.me/905384406201" id="wa">WhatsApp</a>
+</div>
+
+<section>
+<h2 id="servicesTitle"></h2>
+<div class="grid" id="services"></div>
+</section>
+
+<section class="about">
+<h2 id="aboutTitle"></h2>
+<p id="aboutText"></p>
+</section>
+
+<section class="contact">
+<h2 id="contactTitle"></h2>
+<p>Çeşme – İzmir, Türkiye</p>
+<p><a href="tel:+905384406201">0538 440 62 01</a></p>
+<p><a href="mailto:abu.ibrahim199404@gmail.com">abu.ibrahim199404@gmail.com</a></p>
+<a class="btn" href="https://wa.me/905384406201" id="contactWa"></a>
+</section>
+
+<footer>© <span id="year"></span> Ev Tadilat ve Dekorasyon – Çeşme</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const data={
+tr:{
+headline:"Çeşme'de Evinizi Yeniliyoruz",
+intro:"Ev tadilatı ve dekorasyon işlerinizde kaliteli işçilik, profesyonel uygulama ve güvenilir hizmet.",
+call:"Bizi Arayın",wa:"WhatsApp",
+servicesTitle:"Hizmetlerimiz",
+aboutTitle:"Çeşme ve Çevresinde Hizmet",
+aboutText:"Her projeye özenle yaklaşıyor, ihtiyaçlarınıza uygun çözümler sunuyoruz. Fiyat teklifi almak için bizi arayın veya WhatsApp üzerinden proje fotoğraflarınızı gönderin.",
+contactTitle:"Bizimle İletişime Geçin",
+contactWa:"WhatsApp'tan Yazın",
+items:[
+["Ev Tadilatı ve Yenileme","Ev ve dairelerin iç ve dış mekan yenileme işleri."],
+["İç ve Dış Cephe Taş Kaplama","Doğal ve dekoratif taş kaplama uygulamaları."],
+["Mermer ve Granit İşleri","Mermer ve granit kesim, döşeme ve montaj işleri."],
+["Seramik ve Fayans Döşeme","Zemin ve duvar seramik ve fayans uygulamaları."],
+["Mutfak Yenileme","Mutfak düzenleme, yenileme ve dekorasyon."],
+["Banyo Yenileme","Banyo tadilatı, seramik ve yenileme işleri."],
+["Mutfak ve Banyo Tezgahları","Mermer ve granit tezgah uygulamaları."],
+["Havuz Yapımı ve Yenileme","Yüzme havuzu yapımı, kaplama ve yenileme."]
+]},
+en:{
+headline:"We Renovate Your Home in Çeşme",
+intro:"Quality workmanship, professional installation and reliable home renovation and decoration services.",
+call:"Call Us",wa:"WhatsApp",
+servicesTitle:"Our Services",
+aboutTitle:"Serving Çeşme and Nearby Areas",
+aboutText:"We approach every project with care and provide solutions tailored to your needs. Call us for a quote or send project photos via WhatsApp.",
+contactTitle:"Contact Us",
+contactWa:"Message Us on WhatsApp",
+items:[
+["Home Renovation & Remodeling","Interior and exterior renovation for houses and apartments."],
+["Interior & Exterior Stone Cladding","Natural and decorative stone cladding applications."],
+["Marble & Granite Work","Marble and granite cutting, installation and fitting."],
+["Ceramic & Tile Installation","Floor and wall ceramic and tile installation."],
+["Kitchen Renovation","Kitchen remodeling, renovation and decoration."],
+["Bathroom Renovation","Bathroom remodeling, tiling and renovation."],
+["Kitchen & Bathroom Countertops","Marble and granite countertop installation."],
+["Pool Construction & Renovation","Swimming pool construction, cladding and renovation."]
+]}
+};
+
+function changeLang(lang){
+const d=data[lang];
+document.documentElement.lang=lang;
+document.getElementById("headline").textContent=d.headline;
+document.getElementById("intro").textContent=d.intro;
+document.getElementById("call").textContent=d.call;
+document.getElementById("wa").textContent=d.wa;
+document.getElementById("servicesTitle").textContent=d.servicesTitle;
+document.getElementById("aboutTitle").textContent=d.aboutTitle;
+document.getElementById("aboutText").textContent=d.aboutText;
+document.getElementById("contactTitle").textContent=d.contactTitle;
+document.getElementById("contactWa").textContent=d.contactWa;
+document.getElementById("services").innerHTML=d.items.map(x=>`<div class="service"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+}
+changeLang("tr");
+</script>
+</body>
+</html>
